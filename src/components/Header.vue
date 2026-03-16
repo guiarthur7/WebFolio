@@ -11,8 +11,7 @@ import logo from '../images/image.png';
       <ul>
         <li><RouterLink to="/">A propos</RouterLink></li>
         <li><RouterLink to="/skills">Competences</RouterLink></li>
-         <li><RouterLink to="/projets">Projets</RouterLink></li>
-        <li><a href="/contact">Contact</a></li>
+        <li><RouterLink to="/projets">Projets</RouterLink></li>
       </ul>
     </nav>
   </header>
@@ -20,8 +19,7 @@ import logo from '../images/image.png';
 
 <style scoped>
 header {
-  background-color: #8b5cf6;
-  opacity: 0.9;
+  opacity: 0.90;
   color: white;
   padding: 30px;
   display: flex;
@@ -30,7 +28,8 @@ header {
   position: fixed;
   width: 100%;
   z-index: 100;
-  border-bottom: 3px solid rgb(246, 240, 240);
+  border-bottom: 3px solid #8b5cf6;
+  backdrop-filter: blur(5px);
 }
 
 .logo img {
@@ -54,7 +53,6 @@ nav a {
 }
 
 nav a:hover {
-  background-color: rgba(255, 255, 255, 0.2);
-  transform: translateY(-2px);
+  background-color:#8b5cf6;
 }
 </style>

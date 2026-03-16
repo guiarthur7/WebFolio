@@ -1,7 +1,6 @@
 import { createRouter, createWebHistory } from "vue-router";
 import IndexPage from "../pages/index.vue";
 import SkillsPage from "../pages/skills.vue";
-import ContactPage from "../pages/contact.vue";
 import ProjetsPage from "../pages/projets.vue";
 
 const routes = [
@@ -14,11 +13,6 @@ const routes = [
     path: "/skills",
     name: "Skills",
     component: SkillsPage,
-  },
-  {
-    path: "/contact",
-    name: "Contact",
-    component: ContactPage,
   },
   {
     path: "/projets",

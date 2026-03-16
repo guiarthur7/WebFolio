@@ -55,13 +55,14 @@ import Footer from '../components/Footer.vue';
 
 .projet-box {
   display: block;
-  background-color: #8b5cf6;
   padding: 30px 40px;
   border-radius: 20px;
   color: white;
   transition: 0.3s;
   text-decoration: none;
   cursor: pointer;
+  border: 2px solid #8b5cf6;
+  background: transparent; 
 }
 
 .projet-box:hover {
@@ -91,3 +92,7 @@ import Footer from '../components/Footer.vue';
 }
 
 </style>
+
+main {
+  background-color: #1d1e23;
+}

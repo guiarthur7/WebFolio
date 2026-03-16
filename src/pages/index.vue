@@ -2,16 +2,20 @@
 import Header from '../components/Header.vue';
 import Footer from '../components/Footer.vue';
 import Divider from '../components/Divider.vue';
+import { Icon } from '@iconify/vue';
 
 </script>
 
 <template>
-  <Header />
+    <Header />
   
   <main>
     <div class="nom">
-      <h1>ARTHUR</h1>
-      <span class="nomf"><h1>GUILLAUME</h1></span>
+      <h1>Arthur<br><div class="nomf"><h1>Guillaume.</h1></div>
+      </h1>
+      <a href="https://github.com/guiarthur7"><Icon icon="mdi:github" class="icon-col" /></a>
+      <a href="https://www.linkedin.com/in/arthur-guillaume-39b12633b/"><Icon icon="mdi:linkedin" class="icon-col" /></a>
+      <a href="https://www.instagram.com/arthur_gj/"><Icon icon="mdi:instagram" class="icon-col" /></a>
     </div>
 
     <Divider />
@@ -65,25 +69,24 @@ import Divider from '../components/Divider.vue';
 
 .nom {
   margin-bottom: 210px;
-  margin-top: 250px;
-  text-align: center;
+  margin-top: 325px;
+  margin-left: 200px;
+  text-align: left;
+  letter-spacing: 10px;
+  font-size: 7rem ;
 }
 
 .nomf:hover {
-  transform: scale(1.1);
-  color: #a78bfa;
-}
-
-
-.nom h1 {
-  margin: 0;
-  font-size: 15rem;
+  transform: translateX(100px);
+  color:#ffffff;
 }
 
 .nomf {
   color: #8b5cf6;
   transition: 0.3s;
   display: inline-block;
+  font-size: 7rem;
+  margin-left: -14px;
 }
 
 .apropos h2 {
@@ -141,9 +144,9 @@ import Divider from '../components/Divider.vue';
 }
 
 .parcours-content {
+  border: 2px solid #8b5cf6;
   max-width: 900px;
   margin: 0 auto;
-  background-color: #8b5cf6;
   padding: 50px 60px;
   border-radius: 20px;
 }
@@ -175,10 +178,10 @@ import Divider from '../components/Divider.vue';
 }
 
 .timeline-content {
-  background-color: white;
   padding: 25px;
   border-radius: 10px;
   flex: 1;
+  background: rgba(255,255,255,0.10);
 }
 
 .timeline-content h3 {
@@ -188,8 +191,33 @@ import Divider from '../components/Divider.vue';
 }
 
 .timeline-content p {
-  color: #333;
   font-size: 1rem;
   margin: 0;
 }
+
+.par {
+  color: #8b5cf6;
+}
+
+.icons-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-left: 18px;
+}
+
+.icon-col {
+  width: 2.5rem;
+  height: 2.5rem;
+  color: #8b5cf6;
+  transition: color 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+
+.icon-col:hover {
+  color: #fafafa;
+  transform: scale(1.15);
+  transform: translateY(-10px);
+}
+
 </style>

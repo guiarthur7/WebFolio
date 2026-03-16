@@ -89,7 +89,9 @@ import Divider from '../components/Divider.vue';
 
 .langages, .reseau, .bdd {
   max-width: 300px;
-  background-color: #8b5cf6;
+  /* background-color: #8b5cf6; */ /* Supprimé le fond violet */
+  background: transparent;         /* Fond transparent */
+  border: 2px solid #8b5cf6;      /* Ajouté une bordure violette */
   border-radius: 20px;
   padding: 50px;
   font-size: 20px;

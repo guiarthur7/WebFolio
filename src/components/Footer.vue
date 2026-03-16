@@ -13,11 +13,11 @@
 
 <style scoped>
 footer {
-    background-color: #8b5cf6;
     color: white;
     padding: 40px 20px;
     margin-top: auto;
     width: 100%;
+    border-top: 3px solid #8b5cf6;
 }
 
 .container {
@@ -51,7 +51,6 @@ footer {
 
 .footer-links a:hover {
     color: #8b5cf6;
-    background-color: rgba(139, 92, 246, 0.1);
     transform: translateY(-2px);
 }
 </style>
